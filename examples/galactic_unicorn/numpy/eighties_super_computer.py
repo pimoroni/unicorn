@@ -93,7 +93,7 @@ while True:
     boopety_beepety.frequency(random.randint(100, 880))
     boopety_beepety.trigger_attack()
 
-    total = tfinish - tstart
+    total = time.ticks_diff(tfinish, tstart)
     t_total += total
     t_count += 1
 
