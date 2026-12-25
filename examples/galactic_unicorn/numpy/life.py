@@ -127,7 +127,7 @@ while True:
     draw()
     tfinish = time.ticks_ms()
 
-    total = tfinish - tstart
+    total = time.ticks_diff(tfinish, tstart)
     t_total += total
     t_count += 1
 
